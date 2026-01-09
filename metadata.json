@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Pronunciation Coach for Language Learners with new live ",
+  "description": "just added live coach feature but it is acting like gemini s",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
